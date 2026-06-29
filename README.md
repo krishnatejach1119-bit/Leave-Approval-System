@@ -1,2 +1,2 @@
 # Leave-Approval-System
-Employees apply for leave through ServiceNow
+Employees can  apply for leave through ServiceNow
